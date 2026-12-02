@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:13:17Z",
+  "generatedAt": "2026-12-02T22:09:45Z",
   "engineVersion": "2026.09.29-trend-gate",
   "skippedOldEngineRows": 41664,
   "skippedOldEngineResolved": 206749,
@@ -7,51 +7,51 @@
     "1": {
       "SELL": {
         "50-55": {
-          "n": 3869,
+          "n": 3955,
           "predicted": 52.1,
-          "actual": 53.0
+          "actual": 52.8
         },
         "55-60": {
-          "n": 1046,
+          "n": 1063,
           "predicted": 57.3,
-          "actual": 49.3
+          "actual": 49.2
         },
         "60-65": {
-          "n": 275,
+          "n": 287,
           "predicted": 61.7,
-          "actual": 40.4
+          "actual": 40.1
         },
         "65-70": {
-          "n": 175,
+          "n": 178,
           "predicted": 66.1,
-          "actual": 52.0
+          "actual": 51.7
         },
         "70-75": {
-          "n": 5,
-          "predicted": 71.2,
-          "actual": 20.0
+          "n": 6,
+          "predicted": 71.5,
+          "actual": 16.7
         }
       },
       "BUY": {
         "50-55": {
-          "n": 3579,
-          "predicted": 51.6,
+          "n": 3635,
+          "predicted": 51.7,
           "actual": 45.5
         },
         "60-65": {
-          "n": 370,
+          "n": 374,
           "predicted": 61.7,
-          "actual": 44.3
+          "actual": 44.4
         },
         "55-60": {
-          "n": 1552,
+          "n": 1571,
           "predicted": 57.0,
-          "actual": 45.2
+          "actual": 45.1
         },
         "65-70": {
-          "n": 154,
+          "n": 157,
           "predicted": 66.6,
-          "actual": 46.8
+          "actual": 47.1
         },
         "70-75": {
           "n": 13,
@@ -61,60 +61,60 @@
       },
       "NEUTRAL": {
         "50-55": {
-          "n": 12020,
+          "n": 12286,
           "predicted": 50.0,
-          "actual": 26.6
+          "actual": 26.5
         }
       }
     },
     "3": {
       "SELL": {
         "50-55": {
-          "n": 3696,
+          "n": 3794,
           "predicted": 52.1,
-          "actual": 55.9
+          "actual": 55.4
         },
         "55-60": {
-          "n": 1004,
+          "n": 1030,
           "predicted": 57.3,
-          "actual": 48.2
+          "actual": 48.3
         },
         "60-65": {
-          "n": 258,
+          "n": 271,
           "predicted": 61.7,
-          "actual": 41.5
+          "actual": 42.4
         },
         "65-70": {
-          "n": 162,
+          "n": 169,
           "predicted": 66.1,
-          "actual": 50.0
+          "actual": 49.7
         },
         "70-75": {
-          "n": 1,
-          "predicted": 70.0,
-          "actual": 0.0
+          "n": 4,
+          "predicted": 70.8,
+          "actual": 25.0
         }
       },
       "BUY": {
         "50-55": {
-          "n": 3370,
+          "n": 3526,
           "predicted": 51.6,
-          "actual": 42.2
+          "actual": 42.3
         },
         "60-65": {
-          "n": 345,
+          "n": 361,
           "predicted": 61.7,
-          "actual": 43.5
+          "actual": 43.2
         },
         "55-60": {
-          "n": 1469,
+          "n": 1530,
           "predicted": 57.0,
-          "actual": 40.7
+          "actual": 41.5
         },
         "65-70": {
-          "n": 148,
+          "n": 153,
           "predicted": 66.7,
-          "actual": 41.2
+          "actual": 39.9
         },
         "70-75": {
           "n": 13,
@@ -124,7 +124,7 @@
       },
       "NEUTRAL": {
         "50-55": {
-          "n": 11472,
+          "n": 11724,
           "predicted": 50.0,
           "actual": 16.4
         }
@@ -133,24 +133,24 @@
     "5": {
       "SELL": {
         "50-55": {
-          "n": 3514,
+          "n": 3611,
           "predicted": 52.1,
-          "actual": 57.5
+          "actual": 56.6
         },
         "55-60": {
-          "n": 973,
+          "n": 988,
           "predicted": 57.4,
-          "actual": 50.2
+          "actual": 49.8
         },
         "60-65": {
-          "n": 246,
+          "n": 248,
           "predicted": 61.7,
-          "actual": 39.0
+          "actual": 39.1
         },
         "65-70": {
-          "n": 156,
+          "n": 157,
           "predicted": 66.1,
-          "actual": 48.1
+          "actual": 47.8
         },
         "70-75": {
           "n": 1,
@@ -160,24 +160,24 @@
       },
       "BUY": {
         "50-55": {
-          "n": 3183,
+          "n": 3277,
           "predicted": 51.6,
-          "actual": 37.8
+          "actual": 38.8
         },
         "60-65": {
-          "n": 318,
+          "n": 331,
           "predicted": 61.7,
-          "actual": 42.1
+          "actual": 42.9
         },
         "55-60": {
-          "n": 1379,
+          "n": 1421,
           "predicted": 57.0,
-          "actual": 37.9
+          "actual": 39.1
         },
         "65-70": {
-          "n": 141,
+          "n": 146,
           "predicted": 66.7,
-          "actual": 36.9
+          "actual": 38.4
         },
         "70-75": {
           "n": 13,
@@ -187,31 +187,31 @@
       },
       "NEUTRAL": {
         "50-55": {
-          "n": 10996,
+          "n": 11222,
           "predicted": 50.0,
-          "actual": 12.9
+          "actual": 12.8
         }
       }
     },
     "10": {
       "SELL": {
         "50-55": {
-          "n": 3204,
+          "n": 3297,
           "predicted": 52.1,
-          "actual": 62.3
+          "actual": 61.6
         },
         "55-60": {
-          "n": 908,
+          "n": 921,
           "predicted": 57.4,
-          "actual": 56.7
+          "actual": 56.8
         },
         "60-65": {
-          "n": 227,
+          "n": 230,
           "predicted": 61.7,
-          "actual": 47.1
+          "actual": 47.0
         },
         "65-70": {
-          "n": 138,
+          "n": 140,
           "predicted": 66.1,
           "actual": 48.6
         },
@@ -223,24 +223,24 @@
       },
       "BUY": {
         "50-55": {
-          "n": 2734,
+          "n": 2798,
           "predicted": 51.6,
-          "actual": 32.0
+          "actual": 32.2
         },
         "60-65": {
-          "n": 251,
+          "n": 261,
           "predicted": 61.6,
-          "actual": 41.0
+          "actual": 40.6
         },
         "55-60": {
-          "n": 1151,
+          "n": 1177,
           "predicted": 57.0,
-          "actual": 33.0
+          "actual": 33.1
         },
         "65-70": {
-          "n": 114,
+          "n": 116,
           "predicted": 66.7,
-          "actual": 36.0
+          "actual": 36.2
         },
         "70-75": {
           "n": 12,
@@ -250,7 +250,7 @@
       },
       "NEUTRAL": {
         "50-55": {
-          "n": 9813,
+          "n": 10082,
           "predicted": 50.0,
           "actual": 9.1
         }
@@ -259,24 +259,24 @@
     "20": {
       "SELL": {
         "50-55": {
-          "n": 2200,
-          "predicted": 52.2,
+          "n": 2297,
+          "predicted": 52.1,
           "actual": 64.1
         },
         "55-60": {
-          "n": 672,
+          "n": 695,
           "predicted": 57.5,
-          "actual": 56.2
+          "actual": 56.4
         },
         "60-65": {
-          "n": 162,
-          "predicted": 61.7,
-          "actual": 44.4
+          "n": 166,
+          "predicted": 61.8,
+          "actual": 44.0
         },
         "65-70": {
-          "n": 96,
+          "n": 98,
           "predicted": 66.1,
-          "actual": 44.8
+          "actual": 44.9
         },
         "70-75": {
           "n": 1,
@@ -286,34 +286,34 @@
       },
       "BUY": {
         "50-55": {
-          "n": 1871,
+          "n": 1948,
           "predicted": 51.6,
-          "actual": 32.5
+          "actual": 33.0
         },
         "60-65": {
-          "n": 146,
+          "n": 155,
           "predicted": 61.6,
-          "actual": 50.7
+          "actual": 49.7
         },
         "55-60": {
-          "n": 814,
+          "n": 841,
           "predicted": 57.0,
-          "actual": 33.9
+          "actual": 33.8
         },
         "65-70": {
-          "n": 68,
+          "n": 73,
           "predicted": 66.5,
-          "actual": 32.4
+          "actual": 30.1
         },
         "70-75": {
-          "n": 5,
-          "predicted": 71.2,
+          "n": 7,
+          "predicted": 71.4,
           "actual": 0.0
         }
       },
       "NEUTRAL": {
         "50-55": {
-          "n": 7075,
+          "n": 7331,
           "predicted": 50.0,
           "actual": 6.0
         }
@@ -323,17 +323,17 @@
   "byRegion": {
     "ASX": {
       "50-55": {
-        "n": 1582,
+        "n": 1623,
         "predicted": 52.0,
-        "actual": 45.3
+        "actual": 45.8
       },
       "60-65": {
-        "n": 189,
+        "n": 193,
         "predicted": 61.7,
-        "actual": 38.6
+        "actual": 38.9
       },
       "55-60": {
-        "n": 645,
+        "n": 649,
         "predicted": 57.4,
         "actual": 50.4
       },
@@ -345,90 +345,90 @@
     },
     "CRYPTO": {
       "50-55": {
-        "n": 11145,
+        "n": 11415,
         "predicted": 51.8,
         "actual": 46.1
       },
       "55-60": {
-        "n": 4309,
+        "n": 4432,
         "predicted": 57.0,
-        "actual": 38.3
+        "actual": 38.7
       },
       "60-65": {
-        "n": 955,
+        "n": 993,
         "predicted": 61.6,
-        "actual": 42.6
+        "actual": 42.4
       },
       "65-70": {
-        "n": 495,
+        "n": 511,
         "predicted": 66.5,
-        "actual": 50.1
+        "actual": 49.7
       },
       "70-75": {
-        "n": 58,
-        "predicted": 71.3,
-        "actual": 29.3
+        "n": 62,
+        "predicted": 71.4,
+        "actual": 29.0
       }
     },
     "TYO": {
       "50-55": {
-        "n": 1576,
+        "n": 1636,
         "predicted": 51.6,
-        "actual": 50.7
+        "actual": 50.6
       },
       "60-65": {
-        "n": 110,
+        "n": 114,
         "predicted": 61.1,
-        "actual": 37.3
+        "actual": 37.7
       },
       "55-60": {
-        "n": 577,
+        "n": 591,
         "predicted": 57.7,
-        "actual": 52.2
+        "actual": 52.1
       },
       "65-70": {
-        "n": 34,
+        "n": 37,
         "predicted": 66.7,
-        "actual": 29.4
+        "actual": 27.0
       }
     },
     "HKEX": {
       "50-55": {
-        "n": 1409,
-        "predicted": 51.9,
-        "actual": 50.2
+        "n": 1447,
+        "predicted": 51.8,
+        "actual": 50.1
       },
       "55-60": {
-        "n": 674,
+        "n": 691,
         "predicted": 57.0,
-        "actual": 42.3
+        "actual": 43.4
       },
       "60-65": {
-        "n": 180,
+        "n": 185,
         "predicted": 61.8,
-        "actual": 52.8
+        "actual": 53.0
       },
       "65-70": {
-        "n": 92,
+        "n": 94,
         "predicted": 66.3,
-        "actual": 43.5
+        "actual": 42.6
       }
     },
     "NSE": {
       "50-55": {
-        "n": 2837,
+        "n": 2931,
         "predicted": 52.0,
-        "actual": 49.5
+        "actual": 49.4
       },
       "55-60": {
-        "n": 892,
+        "n": 910,
         "predicted": 56.9,
         "actual": 55.4
       },
       "60-65": {
-        "n": 166,
+        "n": 168,
         "predicted": 61.4,
-        "actual": 56.6
+        "actual": 56.5
       },
       "65-70": {
         "n": 38,
@@ -438,14 +438,14 @@
     },
     "XETRA": {
       "50-55": {
-        "n": 1438,
+        "n": 1468,
         "predicted": 51.9,
         "actual": 48.3
       },
       "55-60": {
-        "n": 495,
+        "n": 507,
         "predicted": 57.3,
-        "actual": 42.6
+        "actual": 43.6
       },
       "60-65": {
         "n": 126,
@@ -460,54 +460,54 @@
     },
     "LSE": {
       "50-55": {
-        "n": 1790,
+        "n": 1836,
         "predicted": 52.0,
-        "actual": 48.5
+        "actual": 48.7
       },
       "55-60": {
-        "n": 968,
+        "n": 982,
         "predicted": 57.5,
-        "actual": 38.9
+        "actual": 39.2
       },
       "60-65": {
-        "n": 261,
+        "n": 267,
         "predicted": 61.7,
         "actual": 48.7
       },
       "65-70": {
-        "n": 187,
+        "n": 191,
         "predicted": 66.6,
-        "actual": 35.3
+        "actual": 35.6
       }
     },
     "NYSE": {
       "50-55": {
-        "n": 9443,
+        "n": 9782,
         "predicted": 51.9,
-        "actual": 52.4
+        "actual": 52.1
       },
       "55-60": {
-        "n": 2408,
+        "n": 2475,
         "predicted": 57.3,
-        "actual": 50.4
+        "actual": 50.2
       },
       "60-65": {
-        "n": 611,
+        "n": 638,
         "predicted": 62.0,
-        "actual": 35.5
+        "actual": 35.9
       },
       "65-70": {
-        "n": 408,
+        "n": 418,
         "predicted": 66.0,
         "actual": 49.5
       },
       "70-75": {
-        "n": 7,
+        "n": 9,
         "predicted": 70.0,
         "actual": 0.0
       }
     }
   },
-  "totalRowsConsidered": 148207,
-  "totalResolvedHorizons": 97579
+  "totalRowsConsidered": 149372,
+  "totalResolvedHorizons": 100162
 }
