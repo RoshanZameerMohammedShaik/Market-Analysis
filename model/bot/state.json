@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "createdAt": "2026-09-08T18:13:12Z",
-  "updatedAt": "2026-12-07T02:57:05Z",
-  "runs": 4540,
+  "updatedAt": "2026-12-07T10:12:39Z",
+  "runs": 4560,
   "seedUSD": 10000.0,
   "totals": {
-    "equityUSD": 9216.980707,
+    "equityUSD": 9228.990871,
     "cashUSD": 6163.902545,
     "unsettledCashUSD": 0.0,
-    "holdingsUSD": 3053.078162,
+    "holdingsUSD": 3065.088326,
     "realizedUSD": -281.676568,
-    "unrealizedUSD": -501.342725,
+    "unrealizedUSD": -489.332561,
     "feesUSD": 28.954847,
-    "pnlUSD": -783.019293,
-    "pnlPct": -7.8302,
+    "pnlUSD": -771.009129,
+    "pnlPct": -7.7101,
     "trades": 27
   },
   "sleeves": {
