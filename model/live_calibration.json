@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:08:18Z",
+  "generatedAt": "2026-12-20T22:06:51Z",
   "engineVersion": "2026.09.29-trend-gate",
   "skippedOldEngineRows": 41664,
   "skippedOldEngineResolved": 206749,
@@ -533,6 +533,6 @@
       }
     }
   },
-  "totalRowsConsidered": 164152,
+  "totalRowsConsidered": 164317,
   "totalResolvedHorizons": 131912
 }
