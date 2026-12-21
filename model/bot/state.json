@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "createdAt": "2026-09-08T18:13:12Z",
-  "updatedAt": "2026-12-20T23:44:28Z",
-  "runs": 5060,
+  "updatedAt": "2026-12-21T09:47:18Z",
+  "runs": 5080,
   "seedUSD": 10000.0,
   "totals": {
-    "equityUSD": 9202.978719,
+    "equityUSD": 9187.913588,
     "cashUSD": 6163.902545,
     "unsettledCashUSD": 0.0,
-    "holdingsUSD": 3039.076174,
+    "holdingsUSD": 3024.011043,
     "realizedUSD": -281.676568,
-    "unrealizedUSD": -515.344713,
+    "unrealizedUSD": -530.409844,
     "feesUSD": 28.954847,
-    "pnlUSD": -797.021281,
-    "pnlPct": -7.9702,
+    "pnlUSD": -812.086412,
+    "pnlPct": -8.1209,
     "trades": 27
   },
   "sleeves": {
@@ -106,7 +106,7 @@
       "2026-10-07"
     ],
     "openedToday": {},
-    "lastAccrual": "2026-12-20",
+    "lastAccrual": "2026-12-21",
     "violations": []
   },
   "brokerSummary": "Cash account: no leverage, settled cash only, T+1 settlement, no shorting. Constrained by settlement rather than PDT.",
@@ -117,7 +117,7 @@
       "reversion:MAN": "2026-10-12T14:08:43Z"
     },
     "tradesToday": {},
-    "day": "2026-12-20"
+    "day": "2026-12-21"
   },
   "equityOpen": {
     "engine": 2500.0,
