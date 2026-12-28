@@ -1,10 +1,10 @@
 {
-  "runDate": "2026-12-27T11:11:47.179559Z",
-  "sampleSize": 3929,
+  "runDate": "2026-12-28T12:55:37.460879Z",
+  "sampleSize": 3793,
   "hitRateWith": 49.6,
   "hitRateWithout": 49.6,
   "liftPp": 0.0,
-  "ciHalfWidthPp": 2.2,
+  "ciHalfWidthPp": 2.3,
   "confident": true,
   "finraSamples": 32,
   "caveats": [
