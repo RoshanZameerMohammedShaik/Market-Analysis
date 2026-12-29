@@ -1,12 +1,12 @@
 {
-  "runDate": "2026-12-28T12:55:37.460879Z",
-  "sampleSize": 3793,
-  "hitRateWith": 49.6,
-  "hitRateWithout": 49.6,
+  "runDate": "2026-12-29T12:14:54.639709Z",
+  "sampleSize": 3946,
+  "hitRateWith": 49.9,
+  "hitRateWithout": 49.9,
   "liftPp": 0.0,
-  "ciHalfWidthPp": 2.3,
+  "ciHalfWidthPp": 2.2,
   "confident": true,
-  "finraSamples": 32,
+  "finraSamples": 31,
   "caveats": [
     "FINRA-only replay; OpenInsider + Social velocity historical replay pending.",
     "Backtest accuracy != live accuracy due to penny survivorship bias.",
