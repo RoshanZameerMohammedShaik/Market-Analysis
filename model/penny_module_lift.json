@@ -1,8 +1,8 @@
 {
-  "runDate": "2026-12-30T11:43:02.898884Z",
-  "sampleSize": 3808,
-  "hitRateWith": 50.0,
-  "hitRateWithout": 50.0,
+  "runDate": "2026-12-31T12:11:54.080102Z",
+  "sampleSize": 3846,
+  "hitRateWith": 50.1,
+  "hitRateWithout": 50.1,
   "liftPp": 0.0,
   "ciHalfWidthPp": 2.2,
   "confident": true,
